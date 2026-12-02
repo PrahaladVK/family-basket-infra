@@ -1,0 +1,8 @@
+# Copy to staging.tfvars and fill in your own values (staging.tfvars is git-ignored).
+# Then: terraform plan -var-file=environments/staging.tfvars
+
+project_id            = "your-staging-project-id"
+environment           = "staging"
+region                = "asia-south1"
+firestore_location    = "asia-south1"
+cloudflare_account_id = "your-cloudflare-account-id"
